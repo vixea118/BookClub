@@ -1,17 +1,42 @@
-# bookclub
 
-A new Flutter project.
+# BookClub 💜
 
-## Getting Started
+**Every book has its own stories to tell.**
 
-This project is a starting point for a Flutter application.
+BookClub is a community-based mobile application that allows readers and book owners to connect through book sharing, borrowing, and exchanging.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- User registration and login
+- Reader and Book Owner roles
+- Browse and discover shared books
+- Search books by title or author
+- Filter books by genre
+- Share books with the community
+- Upload and update book cover images
+- Submit and manage borrowing requests
+- Approve or reject borrowing requests
+- Track borrowed books and returns
+- Send and manage book exchange requests
+- Notifications for borrowing and exchange activities
+- User profile management
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- Supabase
+- PostgreSQL
+- Supabase Storage
+
+## Platform
+
+Android
+
+## Project Purpose
+
+BookClub encourages reading, resource sharing, and community connections by making books more accessible through borrowing and exchanging.
+
+## Developer
+
+Student Final Project
